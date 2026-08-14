@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": "2",
+      "name": "Jenny Wilson",
+      "email": "jackson.graham@example.com",
+      "city": "Kulob",
+      "status": false,
+      "phone": 5406585864,
+      "avatar": "https://tse3.mm.bing.net/th/id/OIP.n0m7yGYtaU3UpP4ZgeTZxQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "3",
+      "name": "Guy Hawkins",
+      "email": "jackson.graham@example.com",
+      "city": "Dushanbe",
+      "status": false,
+      "phone": 5406585864,
+      "avatar": "https://tse3.mm.bing.net/th/id/OIP.n0m7yGYtaU3UpP4ZgeTZxQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "4",
+      "name": "Cody Fisher",
+      "email": "jackson.graham@example.com",
+      "city": "Bokhtar",
+      "status": true,
+      "phone": 5406585864,
+      "avatar": "https://tse3.mm.bing.net/th/id/OIP.n0m7yGYtaU3UpP4ZgeTZxQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "5",
+      "name": "Kristin Watson",
+      "email": "kenzi.lawson@example.com",
+      "city": "Khujand",
+      "status": true,
+      "phone": 5406585864,
+      "avatar": "https://tse3.mm.bing.net/th/id/OIP.n0m7yGYtaU3UpP4ZgeTZxQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "6",
+      "name": "Esther Howard",
+      "email": "kenzi.lawson@example.com",
+      "city": "Dushanbe",
+      "status": true,
+      "phone": 5406585864,
+      "avatar": "https://tse3.mm.bing.net/th/id/OIP.n0m7yGYtaU3UpP4ZgeTZxQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "7",
+      "name": "Dianne Russell",
+      "email": "kenzi.lawson@example.com",
+      "city": "Dushanbe",
+      "status": false,
+      "phone": 5406585864,
+      "avatar": "https://tse3.mm.bing.net/th/id/OIP.n0m7yGYtaU3UpP4ZgeTZxQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "8",
+      "name": "Ronald Richards",
+      "email": "kenzi.lawson@example.com",
+      "city": "Hisor",
+      "status": true,
+      "phone": 5406585864,
+      "avatar": "https://tse3.mm.bing.net/th/id/OIP.n0m7yGYtaU3UpP4ZgeTZxQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
